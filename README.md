@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Maryam 👋
+### 👩‍💻 Creative Technologist | Software Engineering & Digital Management
 
-<!--
-**mari011b/mari011b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I merge technical architecture with visual design to build seamless, data-driven experiences.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack & Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎨 **Design & UI Architecture:**
+- HTML, Tailwind CSS, JavaScript, Chart.js
+- Visual Hierarchy & Typography
+- Figma, Adobe Photoshop, Canva
+
+💻 **Core Engineering & Systems:**
+- C++ (Exploring Vector Graphic Engines)
+- SQL & Database Modeling
+- API Integrations & Workflow Automation (n8n)
+- Network Mechanics & Cybersecurity Basics
+
+📈 **Digital Management & Content Strategy:**
+- Social Media Analytics (Meta Business Suite, YouTube Studio)
+- Content Planning & Media Production (Media Team at كلية التميز)
+
+## 🚀 Current Focus
+- Building a C++ Vector Graphics Engine from scratch.
+- Mastering relational database architecture.
